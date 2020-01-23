@@ -1,0 +1,21 @@
+### What that template provides
+
+- Organized code structure
+- Multi-tenancy Support
+- Audit
+- Data Revision
+- Data Provenance
+- Logger
+- Authentication and Authorization 
+- Flexible and Rich ACL control 
+- JWT Impl
+- Token Provider 
+- Caching
+- Retry
+- CORS Flexible Config
+- Exception Handing
+- Scalability 
+- Utility Classes and funcations
+- Concurrency and thread pooling 
+- Best Practice 
+- and more ( refer to the code) 
